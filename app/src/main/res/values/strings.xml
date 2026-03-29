@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ToastApplication</string>
+    <string name="show_simple_toast">Показать Toast</string>
+    <string name="show_toast_with_image">Toast с картинкой</string>
+    <string name="toast_message">Пора изучать Java!</string>
+</resources>
